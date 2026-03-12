@@ -1,0 +1,345 @@
+body {
+  width: 100%;
+  overflow-x: hidden;
+
+}
+.nav {
+  display: flex;
+  margin-left: 9%;
+  margin-top: 30px;
+}
+.nav_container {
+  gap: 10px;
+display: flex;
+margin-bottom: 90px;
+margin-top: 35px;
+}
+.nav_container a {
+  text-decoration: none;
+  border: none;
+  padding: 15px 55px;
+  font-size: 15px;
+}
+.home  {
+  background-color: black;
+  color: #fff;
+}
+ul {
+  list-style: none;
+  display: flex;
+  margin-left: 145px;
+margin-top: 15px;
+}
+ul li {
+display: inline-block;
+position: relative;
+align-items: center;
+margin-top: -20%;
+}
+ul li a {
+  display: block;
+  padding: 5px 5px;
+  color: #000;
+  text-decoration: none;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+ul li ul.dropdown li {
+  display: block;
+  display: flex;
+flex-direction: column;
+}
+ul li ul.dropdown {
+width: 100%;
+background: #fff;
+position: absolute;
+z-index: 999;
+display: none;
+margin-left: -10%;
+}
+.dropdown li a {
+  border: none;
+  margin-top: 10px;
+  text-align: center;
+  margin-left: -40px;
+  padding: 5px 40px;
+}
+ul li a:hover {
+  background: #2F2E2A;
+  color: #FFF;
+transition: 0.5s;
+}
+ul li:hover ul.dropdown {
+  display: block;
+}
+.aboutgsk {
+  background: rgb(233, 226, 226);
+color: #000;
+}
+.aboutgsk:hover {
+  background-color: black;
+  color: white;
+  transition: 0.5s;
+}
+.horizontal_line {
+  border: 2px #2F2E2A solid;
+  width: 150%;
+}
+.horizontal {
+  border: 1px #2F2E2A solid;
+  width: 150%;
+  margin-top: -3px;
+}
+.GSK {
+  margin-left: 80px;
+  margin-top: 10px;
+}
+.horizontal_line {
+  border: 2px #2F2E2A solid;
+  width: 40%;
+  margin-left: 14%;
+   margin-top: -30px;
+}
+.horizontal {
+  border: 1px #2F2E2A solid;
+  width: 40%;
+  margin-top: -3px;
+  margin-left: 14%;
+}
+.all_product {
+display: flex;
+flex-direction: column;
+}
+.services {
+  font-size: 40px;
+  font-weight: 500;
+  margin-left: 190px;
+  margin-top: 40px;
+}
+.horizontal_line {
+  border: 2px #2F2E2A solid;
+  width: 40%;
+  margin-left: 14%;
+   margin-top: -30px;
+}
+.horizontal {
+  border: 1px #2F2E2A solid;
+  width: 40%;
+  margin-top: -3px;
+  margin-left: 14%;
+}
+.component {
+  background-image: url(/image/11062b_62f0356712544a87b392417662c4658df000.avif);
+  background-size: contain;
+  width: 100%;
+  padding-top: 40px;
+  margin-top: -10%;
+}
+.golden_waves_product,
+.golden_waves_quality {
+margin-left: 14%;
+line-height: 25px;
+margin-top: -15px;
+font-size: 16px;
+font-family: georgia;
+}
+.golden_waves_lebanon {
+text-align: center;
+}
+.product {
+  font-size: 45px;
+  font-weight: 500;
+  margin-left: 15%;
+  margin-top: 80px;
+}
+.Copyright {
+  font-family: helvetica;
+  font-size: 17px;
+  color: #2F2E2A;
+  margin-left: 180px;
+}
+.ingredient {
+  display: grid;
+  margin: 0px 5%;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.ingredient a {
+  margin-bottom: 40px;
+}
+.ingredient img {
+  margin-bottom: 20px;
+}
+.spices {
+  display: flex;
+  width: 90%;
+  height: 32vh;
+}
+.herbs_name  {
+  text-decoration: none;
+  color:  #201E1E;
+  font-size: 28px;
+  text-align: center;
+}
+.network  {
+  display: flex;
+  color: #fff;
+  margin: -40px 200px 0px 100px;
+  padding: 50px 0px 20px;
+  gap: 10px;
+}
+.both {
+  display: flex;
+  justify-content: space-between;
+  margin-top: -10px;
+}
+.network > * {
+border: 2px solid black;
+padding: 5px;
+border-radius: 7px;
+background-color: #000;
+}
+.footer_line {
+  border: 1px #2F2E2A solid;
+  width: 80%;
+  margin-top: -3px;
+}
+.footer_underline {
+  border: 2px #2F2E2A solid;
+  width: 80%;
+}
+.navbar_toggle {
+  display: none;
+  height: min-content;
+  margin: 0 10px 0 0;
+  cursor: pointer;
+}
+input[type="checkbox"] {
+  display: none;
+}
+
+input[type="checkbox"]:checked ~ .nav {
+  transform: translateY(0);
+  z-index: 1;
+  top: 75px;
+}
+.menu {
+  display: none;
+}
+
+input[type="checkbox"]:checked ~ .navbar_toggle .bar:nth-child(1) {
+  position: absolute;
+  transform: rotate(45deg);
+}
+input[type="checkbox"]:checked ~ .navbar_toggle .bar:nth-child(2) {
+  transform: rotate(-45deg);
+}
+@media only screen and (max-width: 600px) {
+  .nav {
+     display: flex;
+     flex-direction: column;
+    position: absolute;
+     background-color: #fff;
+     color: white;
+     width: 96%;
+     height: 80vh;
+     top: 75px;
+     padding: 20px 15px;
+     left: 8px;
+     transform: translateY(-150%);
+     z-index: -1;
+      transition: 0.6s; 
+      margin-left: auto; 
+      margin-top: 10%;  
+   } 
+   .nav_container {
+     display: flex;
+     flex-direction: column;
+     margin-top: 20%;
+     margin-left: 10%;
+   }
+   .nav_bar {
+     display: flex;
+ flex-direction: column;
+ text-align: left;
+ align-items: start;
+ margin-left: -1%;
+ line-height: 40px;
+   }
+   .navbar_toggle {
+     display: grid !important;
+ transform: translateY(40%);
+ margin-left: 50%;
+   }
+   .navbar_toggle .bar {
+     width: 30px;
+     height: 1px;
+     background-color: #E40000 !important;
+     border-radius: 5%;
+     transition: 0.4s;
+     margin-left: 60%;
+     margin-top: -80px;
+   }
+   .nav_container a {
+    display: flex;
+    flex-direction: column;
+  }
+  ul {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+  }
+  ul li {
+    margin-left: -20px;
+    width: 150%;
+  }
+  ul li a {
+    margin-bottom: 20px;
+  }
+  .services {
+    font-size: 30px;
+margin-left: 50px;
+  }
+  .GSK {
+    margin-left: 5px;
+  }
+  .component {
+    margin-top: 30px;
+  }
+  .horizontal,
+  .horizontal_line {
+    width: 80%;
+  }
+  .golden_waves_product,
+  .golden_waves_quality {
+    margin-left: 15px;
+    font-size: 15px;
+  }
+  .product_image{
+    width: 100%;
+  }
+  .ingredient {
+    display: flex;
+    flex-direction: column;
+  }
+  .Copyright {
+    margin-left: 20px;
+  }
+  .network  {
+    padding: 50px 0px 20px;
+    margin-bottom: 50px;
+    gap: 10px;
+  }
+  .horizontal_line {
+    width: 90%;
+  }
+  .horizontal {
+    width: 90%;
+  }
+  .both {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    margin-bottom: -60px;
+  }
+}

@@ -1,0 +1,356 @@
+body {
+  font-family:  helvetica;
+  width: 100%;
+  overflow-x: hidden;
+}
+.nav {
+  display: flex;
+  margin-left: 9%;
+  margin-top: 30px;
+}
+.GSK {
+  margin-left: 70px;
+  margin-top: 30px;
+}
+.nav_container {
+  gap: 10px;
+display: flex;
+margin-bottom: 90px;
+margin-top: 35px;
+margin-left: 11%;
+
+}
+.nav_container a {
+  text-decoration: none;
+  border: none;
+  padding: 15px 55px;
+  font-size: 15px;
+}
+.home  {
+  background-color: black;
+  color: #fff;
+}
+ul {
+  list-style: none;
+  display: flex;
+  margin-top: -15%;
+}
+ul li {
+display: inline-block;
+position: relative;
+align-items: center;
+}
+ul li a {
+  display: block;
+  padding: 5px 5px;
+  color: #000;
+  text-decoration: none;
+  font-size: 15px;
+}
+ul li ul.dropdown li {
+  display: block;
+}
+ul li ul.dropdown {
+width: 100%;
+background: #fff;
+position: absolute;
+z-index: 999;
+display: none;
+margin-top: 10px;
+}
+.dropdown li a {
+  border: none;
+  margin-top: 10px;
+  text-align: center;
+  margin-left: -40px;
+  padding: 5px 40px;
+}
+ul li a:hover {
+  background: #2F2E2A;
+  color: #FFF;
+transition: 0.5s;
+}
+ul li:hover ul.dropdown {
+  display: block;
+}
+.aboutgsk {
+  background: rgb(233, 226, 226);
+color: #000;
+}
+.aboutgsk:hover {
+  background-color: black;
+  color: white;
+  transition: 0.5s;
+}
+.Services {
+  font-size: 40px;
+  font-weight: 500;
+  margin-left: 190px;
+  margin-top: 40px;
+}
+.horizontal_line {
+  border: 2px #2F2E2A solid;
+  width: 40%;
+  margin-left: 14%;
+   margin-top: -30px;
+}
+.horizontal {
+  border: 1px #2F2E2A solid;
+  width: 40%;
+  margin-top: -3px;
+  margin-left: 14%;
+}
+.product_import {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-left: -40px;
+}
+.import {
+  margin-top: -40px;
+}
+.transportations {
+margin-top: 20px;
+line-height: 20px;
+}
+.line {
+  border: 2px #2F2E2A solid;
+  width: 72%;
+  margin-top: -30px;
+}
+.vertical_line {
+  border: 1px #2F2E2A solid;
+  width: 72%;
+}
+
+.transport {
+  margin-top: 50px;
+}
+.Distribution {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.international_trading {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  gap: 35px;
+}
+.international {
+  line-height: 25px;
+}
+.all_about {
+  background-image: url(/image/11062b_62f0356712544a87b392417662c4658df000.avif);
+  height: 430vh;
+  background-size: contain;
+  width: 100%;
+  padding-top: 40px;
+  margin-top: -10%;
+}
+.procedure {
+  line-height: 23px;
+margin-left: 14%;
+}
+img {
+  border-radius: 5px;
+}
+.horizontal_line {
+  border: 2px #2F2E2A solid;
+  width: 75%;
+}
+.horizontal {
+  border: 1px #2F2E2A solid;
+  width: 75%;
+}
+.Copyright {
+  font-family: helvetica;
+  font-size: 17px;
+  color: #2F2E2A;
+  margin-left: 180px;
+}
+.menu {
+  display: none;
+}
+footer {
+  margin-top: 5%;
+}
+.both {
+  display: flex;
+  justify-content: space-between;
+  margin-top: -10px;
+}
+.note {
+  margin-bottom: 40px;
+  font-family: georgia;
+}
+.network  {
+  display: flex;
+  color: #fff;
+  margin: -40px 200px 0px 100px;
+  padding: 50px 0px 20px;
+  gap: 10px;
+}
+.network > * {
+border: 2px solid black;
+padding: 5px;
+border-radius: 7px;
+background-color: #000;
+}
+.footer_line {
+  border: 1px #2F2E2A solid;
+  width: 80%;
+  margin-top: -3px;
+}
+.footer_underline {
+  border: 2px #2F2E2A solid;
+  width: 80%;
+}
+.straight_line {
+  margin-top: 30px;
+}
+.navbar_toggle {
+  display: none;
+  height: min-content;
+  margin: 0 10px 0 0;
+  cursor: pointer;
+}
+input[type="checkbox"] {
+  display: none;
+}
+
+input[type="checkbox"]:checked ~ .nav {
+  transform: translateY(0);
+  z-index: 1;
+  top: 75px;
+}
+.menu {
+  display: none;
+}
+
+input[type="checkbox"]:checked ~ .navbar_toggle .bar:nth-child(1) {
+  position: absolute;
+  transform: rotate(45deg);
+}
+input[type="checkbox"]:checked ~ .navbar_toggle .bar:nth-child(2) {
+  transform: rotate(-45deg);
+}
+@media only screen and (max-width: 600px) {
+  .nav {
+     display: flex;
+     flex-direction: column;
+    position: absolute;
+     background-color: #fff;
+     color: white;
+     width: 96%;
+     height: 80vh;
+     top: 75px;
+     padding: 20px 15px;
+     left: 8px;
+     transform: translateY(-150%);
+     z-index: -1;
+      transition: 0.6s; 
+      margin-left: auto; 
+      margin-top: 10%;  
+   } 
+   .nav_container {
+     display: flex;
+     flex-direction: column;
+     margin-top: 20%;
+     margin-left: 10%;
+   }
+   .nav_bar {
+     display: flex;
+ flex-direction: column;
+ text-align: left;
+ align-items: start;
+ margin-left: -1%;
+ line-height: 40px;
+   }
+   .navbar_toggle {
+     display: grid !important;
+ transform: translateY(40%);
+ margin-left: 50%;
+   }
+   .navbar_toggle .bar {
+     width: 30px;
+     height: 1px;
+     background-color: #E40000 !important;
+     border-radius: 5%;
+     transition: 0.4s;
+     margin-left: 60%;
+     margin-top: -60px;
+   }
+   .nav_container a {
+    display: flex;
+    flex-direction: column;
+  }
+  ul {
+    display: flex;
+    flex-direction: column;
+  }
+  .Services {
+    font-size: 30px;
+margin-left: 50px;
+  }
+  .GSK {
+    margin-left: 5px;
+  }
+  .all_about {
+    margin-top: 20px;
+    background-image: url(/image/11062b_62f0356712544a87b392417662c4658df000.avif);
+    height: 400%;
+  }
+ 
+  footer {
+    margin-top: 900%;
+  }
+  .import {
+    width: 85%;
+    margin-left: 60px;
+  }
+  .product_import {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+  }
+  .transportations {
+    font-size: 10px;
+  }
+  .establishment {
+    width: 85%;
+    margin-left: 30px;
+  }
+  .truck {
+    width: 85%;
+    margin-left: 30px;
+  }
+  .international_trading {
+    display: flex;
+    flex-direction: column;
+  }
+  .goods {
+    width: 85%;
+    margin-left: 30px;
+  }
+   .network  {
+    display: flex;
+    margin-left: 40px;
+    margin-top: -10px;
+  }
+   .network  {
+    display: flex;
+    margin-left: 80px;
+    margin-top: -10px;
+  }
+  .horizontal_line {
+    width: 80%;
+  }
+  .horizontal {
+    width: 80%;
+  }
+  footer {
+    margin-top: 20%;
+  }
+  } 
